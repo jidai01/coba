@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>
+      {% block title %}
+        My Django Site
+      {% endblock %}
+    </title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans leading-relaxed min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white shadow-md sticky top-0 z-50">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <h1 class="text-2xl font-bold tracking-wide">My Django Site</h1>
+        <nav class="space-x-6">
+          <a href="/" class="hover:text-blue-200 transition">Home</a>
+          <a href="/about/" class="hover:text-blue-200 transition">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-5xl mx-auto px-6 py-12">
+      {% block content %}
+        <div class="text-center py-20">
+          <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Selamat Datang 🎉</h2>
+          <p class="text-lg text-gray-600">
+            Website ini menggunakan <span class="font-semibold">Django</span> + <span class="font-semibold">TailwindCSS</span>.
+          </p>
+        </div>
+      {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-6 mt-auto">
+      <p class="mb-2">&copy; 2025 My Django Website</p>
+      <p class="text-sm">
+        Dibuat dengan <span class="text-red-400">❤</span> menggunakan Django & TailwindCSS
+      </p>
+    </footer>
+  </body>
+</html>

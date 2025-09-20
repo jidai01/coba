@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  Halaman Utama
+{% endblock %}
+
+{% block content %}
+  <div class="text-center py-16">
+    <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Selamat Datang di Halaman Utama 🎉</h2>
+    <p class="text-lg text-gray-600 mb-8">
+      Django sudah berhasil menggunakan <span class="font-semibold">template custom</span> + <span class="font-semibold">TailwindCSS</span>.
+    </p>
+
+    <a href="/about/" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-700 transition">Pelajari Lebih Lanjut →</a>
+  </div>
+{% endblock %}

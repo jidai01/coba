@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  Tentang Kami
+{% endblock %}
+
+{% block content %}
+  <div class="max-w-3xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-blue-600 pb-2">Tentang Website Ini</h2>
+
+    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+      Website ini dibuat dengan <span class="font-semibold">Django</span> dan diperindah menggunakan
+      <span class="font-semibold text-blue-600">TailwindCSS</span>. Tujuannya adalah untuk memberikan contoh bagaimana frontend Django bisa tampil modern, ringan, dan responsif.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">✨ Django</h3>
+        <p class="text-gray-600">Framework Python yang powerful untuk membangun aplikasi web dengan cepat dan aman.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">🎨 TailwindCSS</h3>
+        <p class="text-gray-600">Utility-first CSS framework yang membuat desain lebih cepat dan fleksibel.</p>
+      </div>
+    </div>
+  </div>
+{% endblock %}
